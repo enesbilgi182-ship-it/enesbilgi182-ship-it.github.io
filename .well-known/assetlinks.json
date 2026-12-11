@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.reyontakip",
+        "sha256_cert_fingerprints": ["10:F5:C0:59:5A:AB:36:AF:79:9E:FC:76:A4:5C:FC:1D:32:C5:64:D6:8B:28:FF:8F:FC:32:60:01:96:9E:70:4D"]
+      }
+    }]
